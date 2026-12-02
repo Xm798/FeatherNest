@@ -64,17 +64,17 @@
       "tintColor": "ea7233",
       "versions": [
         {
-          "version": "2.2.2",
-          "date": "2026-11-26T07:47:53Z",
-          "size": 23878716,
-          "downloadURL": "https://dl.javrocket.top/v2.2.2/AvPlay-2.2.2.ipa"
+          "version": "2.3.0",
+          "date": "2026-12-01T09:51:28Z",
+          "size": 24363689,
+          "downloadURL": "https://dl.javrocket.top/v2.3.0/AvPlay-2.3.0.ipa"
         }
       ],
       "appPermissions": {},
-      "version": "2.2.2",
-      "versionDate": "2026-11-26T07:47:53Z",
-      "size": 23878716,
-      "downloadURL": "https://dl.javrocket.top/v2.2.2/AvPlay-2.2.2.ipa"
+      "version": "2.3.0",
+      "versionDate": "2026-12-01T09:51:28Z",
+      "size": 24363689,
+      "downloadURL": "https://dl.javrocket.top/v2.3.0/AvPlay-2.3.0.ipa"
     },
     {
       "name": "Pixiv Viewer",
@@ -234,6 +234,12 @@
       "tintColor": "ffb003",
       "versions": [
         {
+          "version": "0.2.32",
+          "date": "2026-12-02T07:50:27Z",
+          "size": 48777090,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
+        },
+        {
           "version": "0.2.31",
           "date": "2026-11-20T05:13:46Z",
           "size": 42460860,
@@ -259,10 +265,10 @@
         }
       ],
       "appPermissions": {},
-      "version": "0.2.31",
-      "versionDate": "2026-11-20T05:13:46Z",
-      "size": 42460860,
-      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa"
+      "version": "0.2.32",
+      "versionDate": "2026-12-02T07:50:27Z",
+      "size": 48777090,
+      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
     },
     {
       "name": "EhPanda",
