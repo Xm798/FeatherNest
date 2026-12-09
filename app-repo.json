@@ -5,6 +5,252 @@
   "website": "https://github.com/Xm798/FeatherNest",
   "apps": [
     {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda Team",
+      "iconURL": "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/appicon/appicon-512.png",
+      "localizedDescription": "EhPanda is an unofficial app for iOS and iPadOS that allows users to access and explore adult manga and doujinshi from E-Hentai.\nWith a user-friendly interface, powerful search features, and a vast collection of content, it offers a personalized library and an immersive reading experience.\nNote: EhPanda is not affiliated with or endorsed by E-Hentai.",
+      "subtitle": "Unleash your passion for E-Hentai with EhPanda.",
+      "tintColor": "289979",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-11-30T09:08:57Z",
+          "size": 21045449,
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-11-12T18:13:21Z",
+          "size": 18858405,
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.0.0/EhPanda-AltStore.ipa"
+        },
+        {
+          "version": "2.8.1",
+          "date": "2026-07-20T12:12:04Z",
+          "size": 7352364,
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa"
+        },
+        {
+          "version": "2.7.10",
+          "date": "2024-12-21T03:22:53Z",
+          "size": 7231227,
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa"
+        },
+        {
+          "version": "2.7.9",
+          "date": "2024-12-15T05:32:14Z",
+          "size": 7231285,
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.9/EhPanda.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Home_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/SlideMenu_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Detail_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Comment_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Archive_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Torrent_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/EhSetting_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Filter_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Setting_EN_Light.png",
+        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/DomainFronting_EN_Light.png"
+      ],
+      "version": "3.1.0",
+      "versionDate": "2026-11-30T09:08:57Z",
+      "size": 21045449,
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa"
+    },
+    {
+      "name": "Pixiv Viewer",
+      "bundleIdentifier": "org.eu.cocomi.pxvek",
+      "developerName": "asadahimeka",
+      "iconURL": "https://github.com/asadahimeka/pixiv-viewer-app/blob/main/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png?raw=true",
+      "localizedDescription": "Yet Another Pixiv Illustration & Novel Viewer.",
+      "subtitle": "又一个 pixiv 第三方免登录 APP，提供 pixiv 的插画、动图、漫画和小说等作品的浏览，适配多端样式，提供多种浏览布局选择，支持免代理直连，支持自定义 API 与图床，支持 RefreshToken/OAuth/Cookie 方式登录。",
+      "tintColor": "848ef9",
+      "versions": [
+        {
+          "version": "1.37.6",
+          "date": "2026-10-01T13:09:51Z",
+          "size": 9950182,
+          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.6/pixiv-viewer_1.37.6_ios_unsigned.ipa"
+        },
+        {
+          "version": "1.37.5",
+          "date": "2026-09-24T07:40:13Z",
+          "size": 9934798,
+          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.5/pixiv-viewer_1.37.5_ios_unsigned.ipa"
+        },
+        {
+          "version": "1.32.2",
+          "date": "2026-03-22T08:34:08Z",
+          "size": 8604031,
+          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.32.2/pixiv-viewer_1.32.2_ios_unsigned.ipa"
+        },
+        {
+          "version": "1.25.5",
+          "date": "2025-05-12T03:46:44Z",
+          "size": 7021184,
+          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.25.5/pixiv-viewer_1.25.5_ios_unsigned.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea1.jpg",
+        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea2.jpg",
+        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea3.jpg",
+        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea4.jpg"
+      ],
+      "version": "1.37.6",
+      "versionDate": "2026-10-01T13:09:51Z",
+      "size": 9950182,
+      "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.6/pixiv-viewer_1.37.6_ios_unsigned.ipa"
+    },
+    {
+      "name": "FluxDO",
+      "bundleIdentifier": "com.github.lingyan000.fluxdo",
+      "developerName": "lingyan000",
+      "iconURL": "https://lingyan000.github.io/fluxdo/icon.png",
+      "localizedDescription": "A third-party client for LINUX DO community.",
+      "subtitle": "一个 Linux.do 第三方客户端",
+      "tintColor": "ffb003",
+      "versions": [
+        {
+          "version": "0.2.32",
+          "date": "2026-12-02T07:50:27Z",
+          "size": 48777090,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
+        },
+        {
+          "version": "0.2.31",
+          "date": "2026-11-20T05:13:46Z",
+          "size": 42460860,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa"
+        },
+        {
+          "version": "0.2.30",
+          "date": "2026-11-13T08:38:12Z",
+          "size": 41377170,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.30/fluxdo-unsigned.ipa"
+        },
+        {
+          "version": "0.2.29",
+          "date": "2026-10-20T08:49:53Z",
+          "size": 55505719,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.29/fluxdo-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "version": "0.2.32",
+      "versionDate": "2026-12-02T07:50:27Z",
+      "size": 48777090,
+      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
+    },
+    {
+      "name": "Pixiv Artvier",
+      "bundleIdentifier": "org.augenblick.artvier",
+      "developerName": "kerrinz",
+      "iconURL": "https://github.com/kerrinz/pixiv-artvier/blob/main/assets/icon/ic_launcher.png?raw=true",
+      "localizedDescription": "A third-party app for pixiv. 一个第三方 pixiv App",
+      "subtitle": "A third-party app for pixiv",
+      "tintColor": "848ef9",
+      "versions": [
+        {
+          "version": "0.8.2",
+          "date": "2026-10-18T14:25:29Z",
+          "size": 13244540,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
+        },
+        {
+          "version": "0.8.1",
+          "date": "2026-10-15T14:33:53Z",
+          "size": 13212951,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.1/app-release.ipa"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-10-13T16:03:03Z",
+          "size": 13214046,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.0/app-release.ipa"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-08-03T05:10:22Z",
+          "size": 12034803,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.7.0/app-release.ipa"
+        },
+        {
+          "version": "0.6.4",
+          "date": "2026-04-08T13:58:14Z",
+          "size": 12099429,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.6.4/artvier-ios-0.6.4-release.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [
+        "https://kerrinz.com/files/images/artvier/home_250210.jpg",
+        "https://kerrinz.com/files/images/artvier/profile_230227.jpg",
+        "https://kerrinz.com/files/images/artvier/user_detail_230227.jpg",
+        "https://kerrinz.com/files/images/artvier/illust_detail_230227.jpg"
+      ],
+      "version": "0.8.2",
+      "versionDate": "2026-10-18T14:25:29Z",
+      "size": 13244540,
+      "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
+    },
+    {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "developerName": "suversal",
+      "iconURL": "https://github.com/suversal/WrapPin/raw/main/Design/WrapPin-AppIcon-Light.png",
+      "localizedDescription": "iOS/iPadOS 18+ 本机虚拟定位与路线模拟工具（标准版）。支持在 Apple 地图上固定定位、模拟步行与驾车路线、自定义路线与 GPX 导入、收藏与历史记录及真实位置恢复。标准版需搭配 LocalDevVPN 等兼容设备隧道使用，支持免费 Apple 账号自签。",
+      "subtitle": "iOS 18+ 本机虚拟定位与路线模拟工具（标准版）",
+      "tintColor": "0860f8",
+      "versions": [
+        {
+          "version": "1.0.29",
+          "date": "2026-11-30T13:16:28Z",
+          "size": 7310602,
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa"
+        },
+        {
+          "version": "1.0.28",
+          "date": "2026-11-29T14:42:45Z",
+          "size": 7290189,
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa"
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-11-26T14:45:47Z",
+          "size": 7254821,
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa"
+        },
+        {
+          "version": "1.0.26",
+          "date": "2026-11-24T07:09:57Z",
+          "size": 7161177,
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.26/WrapPin-Standard-1.0.26-build96-unsigned.ipa"
+        },
+        {
+          "version": "1.0.25",
+          "date": "2026-11-18T17:29:45Z",
+          "size": 7117623,
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.25/WrapPin-Standard-1.0.25-build93-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/53a866d2-bf4f-49f3-a51d-a8994072543d",
+        "https://github.com/user-attachments/assets/84d346ae-096a-4eeb-812d-d56100c39df8"
+      ],
+      "version": "1.0.29",
+      "versionDate": "2026-11-30T13:16:28Z",
+      "size": 7310602,
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa"
+    },
+    {
       "name": "WrapPin Tunnel",
       "bundleIdentifier": "com.suversal.wrappin.selfsigned",
       "developerName": "suversal",
@@ -75,252 +321,6 @@
       "versionDate": "2026-12-04T15:19:17Z",
       "size": 23318678,
       "downloadURL": "https://dl.javrocket.top/v2.3.2/AvPlay-2.3.2.ipa"
-    },
-    {
-      "name": "Pixiv Viewer",
-      "bundleIdentifier": "org.eu.cocomi.pxvek",
-      "developerName": "asadahimeka",
-      "iconURL": "https://github.com/asadahimeka/pixiv-viewer-app/blob/main/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png?raw=true",
-      "localizedDescription": "Yet Another Pixiv Illustration & Novel Viewer.",
-      "subtitle": "又一个 pixiv 第三方免登录 APP，提供 pixiv 的插画、动图、漫画和小说等作品的浏览，适配多端样式，提供多种浏览布局选择，支持免代理直连，支持自定义 API 与图床，支持 RefreshToken/OAuth/Cookie 方式登录。",
-      "tintColor": "848ef9",
-      "versions": [
-        {
-          "version": "1.37.6",
-          "date": "2026-10-01T13:09:51Z",
-          "size": 9950182,
-          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.6/pixiv-viewer_1.37.6_ios_unsigned.ipa"
-        },
-        {
-          "version": "1.37.5",
-          "date": "2026-09-24T07:40:13Z",
-          "size": 9934798,
-          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.5/pixiv-viewer_1.37.5_ios_unsigned.ipa"
-        },
-        {
-          "version": "1.32.2",
-          "date": "2026-03-22T08:34:08Z",
-          "size": 8604031,
-          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.32.2/pixiv-viewer_1.32.2_ios_unsigned.ipa"
-        },
-        {
-          "version": "1.25.5",
-          "date": "2025-05-12T03:46:44Z",
-          "size": 7021184,
-          "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.25.5/pixiv-viewer_1.25.5_ios_unsigned.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea1.jpg",
-        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea2.jpg",
-        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea3.jpg",
-        "https://raw.githubusercontent.com/asadahimeka/pixiv-viewer/master/docs/ea4.jpg"
-      ],
-      "version": "1.37.6",
-      "versionDate": "2026-10-01T13:09:51Z",
-      "size": 9950182,
-      "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.6/pixiv-viewer_1.37.6_ios_unsigned.ipa"
-    },
-    {
-      "name": "WrapPin",
-      "bundleIdentifier": "com.suversal.wrappin",
-      "developerName": "suversal",
-      "iconURL": "https://github.com/suversal/WrapPin/raw/main/Design/WrapPin-AppIcon-Light.png",
-      "localizedDescription": "iOS/iPadOS 18+ 本机虚拟定位与路线模拟工具（标准版）。支持在 Apple 地图上固定定位、模拟步行与驾车路线、自定义路线与 GPX 导入、收藏与历史记录及真实位置恢复。标准版需搭配 LocalDevVPN 等兼容设备隧道使用，支持免费 Apple 账号自签。",
-      "subtitle": "iOS 18+ 本机虚拟定位与路线模拟工具（标准版）",
-      "tintColor": "0860f8",
-      "versions": [
-        {
-          "version": "1.0.29",
-          "date": "2026-11-30T13:16:28Z",
-          "size": 7310602,
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa"
-        },
-        {
-          "version": "1.0.28",
-          "date": "2026-11-29T14:42:45Z",
-          "size": 7290189,
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa"
-        },
-        {
-          "version": "1.0.27",
-          "date": "2026-11-26T14:45:47Z",
-          "size": 7254821,
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa"
-        },
-        {
-          "version": "1.0.26",
-          "date": "2026-11-24T07:09:57Z",
-          "size": 7161177,
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.26/WrapPin-Standard-1.0.26-build96-unsigned.ipa"
-        },
-        {
-          "version": "1.0.25",
-          "date": "2026-11-18T17:29:45Z",
-          "size": 7117623,
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.25/WrapPin-Standard-1.0.25-build93-unsigned.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "screenshotURLs": [
-        "https://github.com/user-attachments/assets/53a866d2-bf4f-49f3-a51d-a8994072543d",
-        "https://github.com/user-attachments/assets/84d346ae-096a-4eeb-812d-d56100c39df8"
-      ],
-      "version": "1.0.29",
-      "versionDate": "2026-11-30T13:16:28Z",
-      "size": 7310602,
-      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa"
-    },
-    {
-      "name": "Pixiv Artvier",
-      "bundleIdentifier": "org.augenblick.artvier",
-      "developerName": "kerrinz",
-      "iconURL": "https://github.com/kerrinz/pixiv-artvier/blob/main/assets/icon/ic_launcher.png?raw=true",
-      "localizedDescription": "A third-party app for pixiv. 一个第三方 pixiv App",
-      "subtitle": "A third-party app for pixiv",
-      "tintColor": "848ef9",
-      "versions": [
-        {
-          "version": "0.8.2",
-          "date": "2026-10-18T14:25:29Z",
-          "size": 13244540,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
-        },
-        {
-          "version": "0.8.1",
-          "date": "2026-10-15T14:33:53Z",
-          "size": 13212951,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.1/app-release.ipa"
-        },
-        {
-          "version": "0.8.0",
-          "date": "2026-10-13T16:03:03Z",
-          "size": 13214046,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.0/app-release.ipa"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-08-03T05:10:22Z",
-          "size": 12034803,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.7.0/app-release.ipa"
-        },
-        {
-          "version": "0.6.4",
-          "date": "2026-04-08T13:58:14Z",
-          "size": 12099429,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.6.4/artvier-ios-0.6.4-release.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "screenshotURLs": [
-        "https://kerrinz.com/files/images/artvier/home_250210.jpg",
-        "https://kerrinz.com/files/images/artvier/profile_230227.jpg",
-        "https://kerrinz.com/files/images/artvier/user_detail_230227.jpg",
-        "https://kerrinz.com/files/images/artvier/illust_detail_230227.jpg"
-      ],
-      "version": "0.8.2",
-      "versionDate": "2026-10-18T14:25:29Z",
-      "size": 13244540,
-      "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
-    },
-    {
-      "name": "FluxDO",
-      "bundleIdentifier": "com.github.lingyan000.fluxdo",
-      "developerName": "lingyan000",
-      "iconURL": "https://lingyan000.github.io/fluxdo/icon.png",
-      "localizedDescription": "A third-party client for LINUX DO community.",
-      "subtitle": "一个 Linux.do 第三方客户端",
-      "tintColor": "ffb003",
-      "versions": [
-        {
-          "version": "0.2.32",
-          "date": "2026-12-02T07:50:27Z",
-          "size": 48777090,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
-        },
-        {
-          "version": "0.2.31",
-          "date": "2026-11-20T05:13:46Z",
-          "size": 42460860,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa"
-        },
-        {
-          "version": "0.2.30",
-          "date": "2026-11-13T08:38:12Z",
-          "size": 41377170,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.30/fluxdo-unsigned.ipa"
-        },
-        {
-          "version": "0.2.29",
-          "date": "2026-10-20T08:49:53Z",
-          "size": 55505719,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.29/fluxdo-unsigned.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "version": "0.2.32",
-      "versionDate": "2026-12-02T07:50:27Z",
-      "size": 48777090,
-      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
-    },
-    {
-      "name": "EhPanda",
-      "bundleIdentifier": "app.ehpanda",
-      "developerName": "EhPanda Team",
-      "iconURL": "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/appicon/appicon-512.png",
-      "localizedDescription": "EhPanda is an unofficial app for iOS and iPadOS that allows users to access and explore adult manga and doujinshi from E-Hentai.\nWith a user-friendly interface, powerful search features, and a vast collection of content, it offers a personalized library and an immersive reading experience.\nNote: EhPanda is not affiliated with or endorsed by E-Hentai.",
-      "subtitle": "Unleash your passion for E-Hentai with EhPanda.",
-      "tintColor": "289979",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-11-30T09:08:57Z",
-          "size": 21045449,
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-11-12T18:13:21Z",
-          "size": 18858405,
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.0.0/EhPanda-AltStore.ipa"
-        },
-        {
-          "version": "2.8.1",
-          "date": "2026-07-20T12:12:04Z",
-          "size": 7352364,
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa"
-        },
-        {
-          "version": "2.7.10",
-          "date": "2024-12-21T03:22:53Z",
-          "size": 7231227,
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa"
-        },
-        {
-          "version": "2.7.9",
-          "date": "2024-12-15T05:32:14Z",
-          "size": 7231285,
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.9/EhPanda.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "screenshotURLs": [
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Home_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/SlideMenu_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Detail_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Comment_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Archive_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Torrent_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/EhSetting_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Filter_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/Setting_EN_Light.png",
-        "https://github.com/EhPanda-Team/ehpanda-website/raw/main/public/img/screenshot/DomainFronting_EN_Light.png"
-      ],
-      "version": "3.1.0",
-      "versionDate": "2026-11-30T09:08:57Z",
-      "size": 21045449,
-      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa"
     },
     {
       "name": "AirCard",
