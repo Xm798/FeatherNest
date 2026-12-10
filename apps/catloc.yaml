@@ -1,0 +1,17 @@
+# App Basic Information
+name: CatLoc
+bundleIdentifier: dev.catloc.ios
+developerName: iiranlin
+iconURL: https://github.com/iiranlin/CatLoc/raw/main/Resources/Assets.xcassets/AppIcon.appiconset/CatLoc.png
+localizedDescription: "面向 iOS 18+ iPhone 的本机定位三合一工具，整合 Reloc 外设定位、Locus 虚拟定位与基于 LocalDevVPN 的内置回环隧道（CatLocTunnel）。支持外设直连（无需配对或 VPN）与虚拟定位双模式切换，共用地图、搜索、坐标输入、收藏、历史及 GPX 导入导出，并提供实时摇杆、航向巡航、配速、路线规划与手绘路线、后台保活和快捷指令。使用内置隧道时签名需保留 CatLocTunnel 扩展及 Packet Tunnel Provider 权限。"
+subtitle: "iOS 18+ 本机定位三合一 · 外设定位、虚拟定位、内置回环隧道"
+tintColor: "0d7a72"
+
+appPermissions: {}
+
+# GitHub Release Configuration
+github:
+  owner: iiranlin
+  repo: CatLoc
+  assetPattern: "*.ipa"
+  maxVersions: 5
