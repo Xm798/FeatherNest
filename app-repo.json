@@ -234,6 +234,12 @@
       "tintColor": "ffb003",
       "versions": [
         {
+          "version": "0.2.33",
+          "date": "2026-12-14T16:04:21Z",
+          "size": 52373657,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa"
+        },
+        {
           "version": "0.2.32",
           "date": "2026-12-02T07:50:27Z",
           "size": 48777090,
@@ -259,10 +265,10 @@
         }
       ],
       "appPermissions": {},
-      "version": "0.2.32",
-      "versionDate": "2026-12-02T07:50:27Z",
-      "size": 48777090,
-      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
+      "version": "0.2.33",
+      "versionDate": "2026-12-14T16:04:21Z",
+      "size": 52373657,
+      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa"
     },
     {
       "name": "EhPanda",
