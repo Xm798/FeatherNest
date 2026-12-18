@@ -5,34 +5,6 @@
   "website": "https://github.com/Xm798/FeatherNest",
   "apps": [
     {
-      "name": "CatLoc",
-      "bundleIdentifier": "dev.catloc.ios",
-      "developerName": "iiranlin",
-      "iconURL": "https://github.com/iiranlin/CatLoc/raw/main/Resources/Assets.xcassets/AppIcon.appiconset/CatLoc.png",
-      "localizedDescription": "面向 iOS 18+ iPhone 的本机定位三合一工具，整合 Reloc 外设定位、Locus 虚拟定位与基于 LocalDevVPN 的内置回环隧道（CatLocTunnel）。支持外设直连（无需配对或 VPN）与虚拟定位双模式切换，共用地图、搜索、坐标输入、收藏、历史及 GPX 导入导出，并提供实时摇杆、航向巡航、配速、路线规划与手绘路线、后台保活和快捷指令。使用内置隧道时签名需保留 CatLocTunnel 扩展及 Packet Tunnel Provider 权限。",
-      "subtitle": "iOS 18+ 本机定位三合一 · 外设定位、虚拟定位、内置回环隧道",
-      "tintColor": "0d7a72",
-      "versions": [
-        {
-          "version": "1.0.0-build.7",
-          "date": "2026-12-02T03:48:31Z",
-          "size": 3606183,
-          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-11-27T06:07:48Z",
-          "size": 3734553,
-          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "version": "1.0.0-build.7",
-      "versionDate": "2026-12-02T03:48:31Z",
-      "size": 3606183,
-      "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
-    },
-    {
       "name": "Pixiv Viewer",
       "bundleIdentifier": "org.eu.cocomi.pxvek",
       "developerName": "asadahimeka",
@@ -79,6 +51,28 @@
       "downloadURL": "https://github.com/asadahimeka/pixiv-viewer-app/releases/download/v1.37.6/pixiv-viewer_1.37.6_ios_unsigned.ipa"
     },
     {
+      "name": "AvPlay",
+      "bundleIdentifier": "com.javdb.avplay",
+      "developerName": "anonymousjav",
+      "iconURL": "https://www.javrocket.top/art/app_icon.png",
+      "localizedDescription": "一个优雅的开车 App，覆盖日本、中文、欧美、动漫等资源，支持在线观看与内置播放器。仅供研究与学习交流使用。",
+      "subtitle": "一个优雅的开车 App · 全平台覆盖",
+      "tintColor": "ea7233",
+      "versions": [
+        {
+          "version": "2.3.4",
+          "date": "2026-12-18T16:18:16Z",
+          "size": 23481705,
+          "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "version": "2.3.4",
+      "versionDate": "2026-12-18T16:18:16Z",
+      "size": 23481705,
+      "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa"
+    },
+    {
       "name": "AirCard",
       "bundleIdentifier": "com.mak5er.aircard",
       "developerName": "Mak5er",
@@ -117,98 +111,6 @@
       "versionDate": "2026-10-04T12:22:53Z",
       "size": 4638147,
       "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa"
-    },
-    {
-      "name": "FluxDO",
-      "bundleIdentifier": "com.github.lingyan000.fluxdo",
-      "developerName": "lingyan000",
-      "iconURL": "https://lingyan000.github.io/fluxdo/icon.png",
-      "localizedDescription": "A third-party client for LINUX DO community.",
-      "subtitle": "一个 Linux.do 第三方客户端",
-      "tintColor": "ffb003",
-      "versions": [
-        {
-          "version": "0.2.33",
-          "date": "2026-12-14T16:04:21Z",
-          "size": 52373657,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa"
-        },
-        {
-          "version": "0.2.32",
-          "date": "2026-12-02T07:50:27Z",
-          "size": 48777090,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
-        },
-        {
-          "version": "0.2.31",
-          "date": "2026-11-20T05:13:46Z",
-          "size": 42460860,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa"
-        },
-        {
-          "version": "0.2.30",
-          "date": "2026-11-13T08:38:12Z",
-          "size": 41377170,
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.30/fluxdo-unsigned.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "version": "0.2.33",
-      "versionDate": "2026-12-14T16:04:21Z",
-      "size": 52373657,
-      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa"
-    },
-    {
-      "name": "Pixiv Artvier",
-      "bundleIdentifier": "org.augenblick.artvier",
-      "developerName": "kerrinz",
-      "iconURL": "https://github.com/kerrinz/pixiv-artvier/blob/main/assets/icon/ic_launcher.png?raw=true",
-      "localizedDescription": "A third-party app for pixiv. 一个第三方 pixiv App",
-      "subtitle": "A third-party app for pixiv",
-      "tintColor": "848ef9",
-      "versions": [
-        {
-          "version": "0.8.2",
-          "date": "2026-10-18T14:25:29Z",
-          "size": 13244540,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
-        },
-        {
-          "version": "0.8.1",
-          "date": "2026-10-15T14:33:53Z",
-          "size": 13212951,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.1/app-release.ipa"
-        },
-        {
-          "version": "0.8.0",
-          "date": "2026-10-13T16:03:03Z",
-          "size": 13214046,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.0/app-release.ipa"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-08-03T05:10:22Z",
-          "size": 12034803,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.7.0/app-release.ipa"
-        },
-        {
-          "version": "0.6.4",
-          "date": "2026-04-08T13:58:14Z",
-          "size": 12099429,
-          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.6.4/artvier-ios-0.6.4-release.ipa"
-        }
-      ],
-      "appPermissions": {},
-      "screenshotURLs": [
-        "https://kerrinz.com/files/images/artvier/home_250210.jpg",
-        "https://kerrinz.com/files/images/artvier/profile_230227.jpg",
-        "https://kerrinz.com/files/images/artvier/user_detail_230227.jpg",
-        "https://kerrinz.com/files/images/artvier/illust_detail_230227.jpg"
-      ],
-      "version": "0.8.2",
-      "versionDate": "2026-10-18T14:25:29Z",
-      "size": 13244540,
-      "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
     },
     {
       "name": "WrapPin",
@@ -261,26 +163,32 @@
       "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa"
     },
     {
-      "name": "AvPlay",
-      "bundleIdentifier": "com.javdb.avplay",
-      "developerName": "anonymousjav",
-      "iconURL": "https://www.javrocket.top/art/app_icon.png",
-      "localizedDescription": "一个优雅的开车 App，覆盖日本、中文、欧美、动漫等资源，支持在线观看与内置播放器。仅供研究与学习交流使用。",
-      "subtitle": "一个优雅的开车 App · 全平台覆盖",
-      "tintColor": "ea7233",
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "iconURL": "https://github.com/iiranlin/CatLoc/raw/main/Resources/Assets.xcassets/AppIcon.appiconset/CatLoc.png",
+      "localizedDescription": "面向 iOS 18+ iPhone 的本机定位三合一工具，整合 Reloc 外设定位、Locus 虚拟定位与基于 LocalDevVPN 的内置回环隧道（CatLocTunnel）。支持外设直连（无需配对或 VPN）与虚拟定位双模式切换，共用地图、搜索、坐标输入、收藏、历史及 GPX 导入导出，并提供实时摇杆、航向巡航、配速、路线规划与手绘路线、后台保活和快捷指令。使用内置隧道时签名需保留 CatLocTunnel 扩展及 Packet Tunnel Provider 权限。",
+      "subtitle": "iOS 18+ 本机定位三合一 · 外设定位、虚拟定位、内置回环隧道",
+      "tintColor": "0d7a72",
       "versions": [
         {
-          "version": "2.3.3",
-          "date": "2026-12-16T08:22:58Z",
-          "size": 23481585,
-          "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa"
+          "version": "1.0.0-build.7",
+          "date": "2026-12-02T03:48:31Z",
+          "size": 3606183,
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-27T06:07:48Z",
+          "size": 3734553,
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa"
         }
       ],
       "appPermissions": {},
-      "version": "2.3.3",
-      "versionDate": "2026-12-16T08:22:58Z",
-      "size": 23481585,
-      "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa"
+      "version": "1.0.0-build.7",
+      "versionDate": "2026-12-02T03:48:31Z",
+      "size": 3606183,
+      "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
     },
     {
       "name": "EhPanda",
@@ -341,6 +249,46 @@
       "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa"
     },
     {
+      "name": "FluxDO",
+      "bundleIdentifier": "com.github.lingyan000.fluxdo",
+      "developerName": "lingyan000",
+      "iconURL": "https://lingyan000.github.io/fluxdo/icon.png",
+      "localizedDescription": "A third-party client for LINUX DO community.",
+      "subtitle": "一个 Linux.do 第三方客户端",
+      "tintColor": "ffb003",
+      "versions": [
+        {
+          "version": "0.2.33",
+          "date": "2026-12-14T16:04:21Z",
+          "size": 52373657,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa"
+        },
+        {
+          "version": "0.2.32",
+          "date": "2026-12-02T07:50:27Z",
+          "size": 48777090,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa"
+        },
+        {
+          "version": "0.2.31",
+          "date": "2026-11-20T05:13:46Z",
+          "size": 42460860,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa"
+        },
+        {
+          "version": "0.2.30",
+          "date": "2026-11-13T08:38:12Z",
+          "size": 41377170,
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.30/fluxdo-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "version": "0.2.33",
+      "versionDate": "2026-12-14T16:04:21Z",
+      "size": 52373657,
+      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa"
+    },
+    {
       "name": "WrapPin Tunnel",
       "bundleIdentifier": "com.suversal.wrappin.selfsigned",
       "developerName": "suversal",
@@ -389,6 +337,58 @@
       "versionDate": "2026-11-30T13:16:28Z",
       "size": 7368615,
       "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Tunnel-1.0.29-build108-unsigned.ipa"
+    },
+    {
+      "name": "Pixiv Artvier",
+      "bundleIdentifier": "org.augenblick.artvier",
+      "developerName": "kerrinz",
+      "iconURL": "https://github.com/kerrinz/pixiv-artvier/blob/main/assets/icon/ic_launcher.png?raw=true",
+      "localizedDescription": "A third-party app for pixiv. 一个第三方 pixiv App",
+      "subtitle": "A third-party app for pixiv",
+      "tintColor": "848ef9",
+      "versions": [
+        {
+          "version": "0.8.2",
+          "date": "2026-10-18T14:25:29Z",
+          "size": 13244540,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
+        },
+        {
+          "version": "0.8.1",
+          "date": "2026-10-15T14:33:53Z",
+          "size": 13212951,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.1/app-release.ipa"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-10-13T16:03:03Z",
+          "size": 13214046,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.0/app-release.ipa"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-08-03T05:10:22Z",
+          "size": 12034803,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.7.0/app-release.ipa"
+        },
+        {
+          "version": "0.6.4",
+          "date": "2026-04-08T13:58:14Z",
+          "size": 12099429,
+          "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.6.4/artvier-ios-0.6.4-release.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [
+        "https://kerrinz.com/files/images/artvier/home_250210.jpg",
+        "https://kerrinz.com/files/images/artvier/profile_230227.jpg",
+        "https://kerrinz.com/files/images/artvier/user_detail_230227.jpg",
+        "https://kerrinz.com/files/images/artvier/illust_detail_230227.jpg"
+      ],
+      "version": "0.8.2",
+      "versionDate": "2026-10-18T14:25:29Z",
+      "size": 13244540,
+      "downloadURL": "https://github.com/kerrinz/pixiv-artvier/releases/download/0.8.2/app-release.ipa"
     }
   ],
   "news": []
